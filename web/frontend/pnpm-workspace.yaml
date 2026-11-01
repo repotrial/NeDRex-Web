@@ -1,0 +1,10 @@
+allowBuilds:
+  '@fortawesome/fontawesome-common-types': true
+  '@fortawesome/fontawesome-free': true
+  '@fortawesome/fontawesome-svg-core': true
+  '@fortawesome/free-solid-svg-icons': true
+  '@parcel/watcher': true
+  core-js: true
+  fibers: true
+  vis-data: true
+  vis-network: true
